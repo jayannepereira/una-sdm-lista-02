@@ -1,0 +1,8 @@
+{
+  "Nome": "Shopping Iguatemi",
+  "Endereco": "Av. Brigadeiro Faria Lima",
+  "QuantidadeLojas": 300,
+  "TemCinema": true,
+  "HorarioAbertura": "10:00",
+  "HorarioFechamento": "22:00"
+}

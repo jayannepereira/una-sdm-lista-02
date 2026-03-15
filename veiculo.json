@@ -1,0 +1,9 @@
+{
+  "Placa": "ABC-1234",
+  "Modelo": "Civic",
+  "Marca": "Honda",
+  "Ano": 2022,
+  "Cor": "Prata",
+  "Preco": 120000.00,
+  "Novo": true
+}

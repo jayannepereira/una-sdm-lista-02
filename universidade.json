@@ -1,0 +1,8 @@
+{
+  "Id": 1,
+  "Nome": "Universidade de São Paulo",
+  "Sigla": "USP",
+  "Campus": "Butantã",
+  "CursosDisponiveis": ["Medicina", "Engenharia", "Direito"],
+  "Publica": true
+}
